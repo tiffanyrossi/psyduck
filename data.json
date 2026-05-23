@@ -1,0 +1,65 @@
+[
+    {
+        "nome": "psyduck (007/∞)",
+        "imagem": "cards/007.png",
+        "set": "megaevolução promo",
+        "id": "007/∞",
+        "raridade": "promocional"
+    },
+    {
+        "nome": "psyduck (054/165)",
+        "imagem": "cards/054.jpg",
+        "set": "MEW ",
+        "id": "90/132",
+        "raridade": "comum"
+    },
+    {
+        "nome": "misty's psyduck",
+        "imagem": "cards/mistys-psyduck.jpg",
+        "set": "destined rivals",
+        "id": "045/182",
+        "raridade": "illustration rare"
+    },
+    {
+        "nome": "psyduck (028/189)",
+        "imagem": "cards/028.jpg",
+        "set": "estrelas radiantes",
+        "id": "028/189",
+        "raridade": "comum"
+    },
+        {
+        "nome": "psyduck (024/203)",
+        "imagem": "cards/024.png",
+        "set": "céus em evolução",
+        "id": "024/203",
+        "raridade": "comum"
+    },
+    { 
+        "nome": "psyduck (40/236)",
+        "imagem": "cards/40.png",
+        "set": "eclipse cósmico",
+        "id": "40/236",
+        "raridade": "comum"
+    },
+    { 
+        "nome": "psyduck (87/127)",
+        "imagem": "cards/87.png",
+        "set": "platinum",
+        "id": "87/127",
+        "raridade": "comum"
+    },
+    { 
+        "nome": "psyduck (74/102)",
+        "imagem": "cards/74.png",
+        "set": "triunfante",
+        "id": "74/102",
+        "raridade": "comum"
+    },
+    { 
+        "nome": "psyduck (65/82)",
+        "imagem": "cards/65.jpg",
+        "set": "team rocket",
+        "id": "65/82",
+        "raridade": "comum"
+    } 
+]
